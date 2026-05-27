@@ -3,8 +3,9 @@ The Sales and Inventory Analysis Project is designed to provide actionable insig
 
 • Performed data cleaning and pre-processing using Excel & Power BI Tools to prepare Product and Sales data 
 for analysis. 
+
 • Analyzed sales and product data to uncover revenue trends, user demographics and product preferences. 
 Built interactive dashboards highlighting: 
-• Total Sales by Year, Country wise Total Sales, Sales by Store Type and Total Sales by Product Category 
+1) Total Sales by Year, Country wise Total Sales, Sales by Store Type and Total Sales by Product Category 
 with Tiles of Total Profit and Profit margin (%). 
-• Product wise sold quantity, profit and profit margin (%). ****
+2) Product wise sold quantity, profit and profit margin (%).
